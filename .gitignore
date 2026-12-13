@@ -1,0 +1,24 @@
+# Secretos: nunca subir
+.env
+API KEY.txt
+*.key
+
+# Entorno virtual y caché de Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+*.db
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Archivo vacío sobrante (el bueno es .gitignore)
+gitignore.txt
