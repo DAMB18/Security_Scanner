@@ -2,6 +2,10 @@
 
 Escáner de vulnerabilidades en código fuente usando IA (Google Gemini). Lee un archivo, lo envía al modelo y muestra cada hallazgo con su severidad coloreada en la terminal.
 
+Python
+Security
+Gemini
+
 ## Ejemplo de salida
 
 ```
